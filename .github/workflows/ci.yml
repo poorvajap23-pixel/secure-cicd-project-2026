@@ -59,3 +59,10 @@ jobs:
 
       - name: Build Docker Image
         run: docker build -t secure-student-app .
+      - name: Build and Push Docker Image
+        run: |
+          docker build -t poorvajap2323/secure-student-app:latest .
+          docker push poorvajap2323/secure-student-app:lates
+
+
+
