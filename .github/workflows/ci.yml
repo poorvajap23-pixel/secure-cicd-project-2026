@@ -63,6 +63,6 @@ jobs:
         run: |
           docker build -t poorvajap2323/secure-student-app:latest .
           docker push poorvajap2323/secure-student-app:lates
-
+docker push poorvajap2323/secure-student-app:latest
 
 
